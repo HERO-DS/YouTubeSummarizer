@@ -1,0 +1,18 @@
+# Python bytecode (Junk files)
+__pycache__/
+*.pyc
+
+# Local Virtual Environments (If you ever put a virtual env inside this folder)
+.venv/
+env/
+venv/
+
+# AI Model weights and downloaded assets
+*.bin
+*.safetensors
+*.h5
+
+# Configuration and OS files
+.env
+.DS_Store
+Thumbs.db
