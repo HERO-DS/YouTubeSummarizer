@@ -1,0 +1,9 @@
+# Core Machine Learning Frameworks
+torch>=2.0.0
+transformers>=4.40.0
+
+# User Interface
+gradio>=4.0.0
+
+# Data Extraction
+youtube-transcript-api>=0.6.0
